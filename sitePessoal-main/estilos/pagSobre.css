@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+body{
+    background-color: #ddd;
+    font-family: "Arial Narrow";
+    color: #444;
+    line-height: 1.5;
+}
+section header{
+    font-size: 30px;
+    font-weight: bold;
+    color: #db8102;
+    line-height: 2.5;
+    }
+footer ul{
+    list-style: none;
+}
+
+body > header{
+    background-color: #333;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 80px;
+    z-index: 1000;
+}
+
+header figure{
+    margin-right: 15px;
+}
+
+header h1{
+    font-size: 24px;
+}
+
+/* Área principal */
+main{
+    display: flex;
+    margin-top: 80px;
+    min-height: calc(100vh - 80px);
+}
+
+/* Menu lateral */
+nav{
+    width: 200px;
+    background-color: #333;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav li{
+    position: relative;
+}
+
+nav li a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+}
+
+nav li a:hover{
+    background-color: red;
+}
+
+/* Dropdown */
+.dropdown-menu{
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background-color: white;
+    min-width: 150px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+.dropdown-menu a{
+    color: black;
+}
+
+.dropdown-menu a:hover{
+    background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+/* Conteúdo */
+section{
+    flex: 1;
+    padding: 20px;
+    text-align: center;
+}
+
+section h1{
+    margin-bottom: 15px;
+}
+
+section p{
+    line-height: 1.6;
+}
+
+/* Rodapé */
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p{
+    margin: 5px 0;
+}
+aside{
+    width: 250px;
+    background-color: #eee;
+    padding: 15px;
+    border-radius: 10px;
+    margin-left: 20px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* Responsivo */
+@media (max-width: 767px){
+
+    main{
+        flex-direction: column;
+    }
+
+    nav{
+        width: 100%;
+    }
+
+    .dropdown-menu{
+        position: static;
+    }
+}

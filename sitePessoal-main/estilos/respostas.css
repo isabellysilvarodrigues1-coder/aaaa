@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #dcdcdc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CABEÇALHO */
+header{
+    height: 80px;
+    background-color: #333;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+header h1{
+    margin-left: 15px;
+}
+
+/* CONTEÚDO */
+main{
+    flex: 1;
+    display: flex;
+}
+
+/* MENU */
+nav{
+    width: 180px;
+    background-color: #333;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav li{
+    position: relative;
+}
+
+nav li a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    transition: 0.3s;
+}
+
+nav li a:hover{
+    background-color: red;
+}
+
+/* DROPDOWN */
+.dropdown-menu{
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    min-width: 150px;
+    background-color: white;
+    box-shadow: 0 0 5px rgba(0,0,0,.3);
+}
+
+.dropdown-menu a{
+    color: black;
+}
+
+.dropdown-menu a:hover{
+    background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+/* ÁREA PRINCIPAL */
+.conteudo{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+    text-align: center;
+}
+
+.conteudo h1{
+    font-size: 42px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.conteudo p{
+    font-size: 18px;
+    color: #555;
+}
+
+/* RODAPÉ */
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p{
+    margin: 5px 0;
+}

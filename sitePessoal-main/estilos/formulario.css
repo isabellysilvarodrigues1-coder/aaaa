@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Área principal */
+main{
+    display: flex;
+    margin-top: 80px;
+    min-height: calc(100vh - 80px);
+}
+
+/* Menu lateral */
+nav{
+    width: 200px;
+    background-color: #333;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav li{
+    position: relative;
+}
+
+nav li a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+}
+
+nav li a:hover{
+    background-color: red;
+}
+
+/* Dropdown */
+.dropdown-menu{
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background-color: white;
+    min-width: 150px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+.dropdown-menu a{
+    color: black;
+}
+
+.dropdown-menu a:hover{
+    background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+/* Títulos */
+h2{
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Perfil */
+.perfil{
+    border-right: 1px solid #999;
+    padding-right: 20px;
+}
+.perfil p{
+    max-width: 600px;
+}
+
+/* Cabeçalho das seções */
+section header{
+    all: unset;
+    display: inline-block;
+    background: linear-gradient(45deg, #ffd700, #ffcc00);
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Conteúdo principal */
+section{
+    flex: 1;
+    padding: 20px;
+}
+
+section ul{
+    margin-top: 10px;
+    text-align: center;
+    list-style: none;
+}
+
+section ul li:hover{
+    color: #008000;
+    transform: translateX(5px);
+    cursor: pointer;
+}
+
+/* Barra lateral */
+aside{
+    width: 250px;
+    background-color: #eee;
+    padding: 15px;
+    border-radius: 10px;
+    margin-left: 20px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+aside img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+figure img{
+    width: 400px;
+    height: auto;
+}
+aside a{
+    display: block;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+aside a:hover{
+    background-color: red;
+}
+
+/* Rodapé */
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsividade */
+@media(max-width:768px){
+
+    main{
+        flex-direction: column;
+    }
+
+    nav{
+        width: 100%;
+    }
+
+    section{
+        width: 100%;
+    }
+
+    aside{
+        width: 100%;
+        margin-left: 0;
+        margin-top: 20px;
+    }
+
+    .dropdown-menu{
+        position: static;
+    }
+}
